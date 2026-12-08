@@ -1,10 +1,8 @@
-# BLAZERGAMES
+# MUSICKING GAMES
 
-*Subscribe to Blazer!!!*
-https://youtube.com/c/blazerhm
+*Subscribe to MUSICKINGTHEGAMER!!!*
+(https://www.youtube.com/@MusickingTheGamer)
 
-## Deployment
-Here are some other deployment options to deploy the site on your own.
 
 [![Run on Replit](https://raw.githubusercontent.com/BinBashBanana/deploy-buttons/master/buttons/remade/replit.svg)](https://replit.com/github/beforeblazergithub/BlazerGames)
 <br>
